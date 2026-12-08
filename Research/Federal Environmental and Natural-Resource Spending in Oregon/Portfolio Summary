@@ -1,0 +1,5 @@
+Federal Environmental and Natural-Resource Spending in Oregon | Power BI
+
+Developed an interactive Power BI dashboard analyzing approximately $9.52 billion in federal prime-award obligations associated with Oregon during FY2020–FY2025. Integrated and standardized federal assistance and contract transaction datasets from USAspending.gov using Power Query, and created DAX measures to analyze funding by awarding agency, fiscal year, award family, county, and recipient. Identified major funding recipients and geographic reporting limitations, including approximately $4.50 billion in obligations without specified county information. Documented data sources, methodology, and analytical limitations to support transparency and reproducibility.
+
+Tools: Power BI Desktop, Power Query, DAX, USAspending.gov data
