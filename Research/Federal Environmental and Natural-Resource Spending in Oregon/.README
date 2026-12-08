@@ -1,0 +1,40 @@
+# Federal Environmental and Natural-Resource Spending in Oregon
+
+## Project Overview
+
+This project uses federal prime-award transaction data from USAspending.gov to examine federal funding obligations associated with activities performed in Oregon during fiscal years 2020–2025.
+
+The analysis focuses on three federal departments or agencies:
+
+- Environmental Protection Agency (EPA)
+- Department of the Interior (DOI)
+- Department of Agriculture (USDA)
+
+## Data and Methodology
+
+The project combines two categories of prime-award transactions:
+
+- Assistance transactions, including grants and cooperative agreements.
+- Contract transactions.
+
+The datasets were standardized and appended in Power Query to create a unified transaction table. Net federal obligations were calculated by summing the `federal_action_obligation` field.
+
+## Dashboard Contents
+
+The dashboard presents:
+
+- Total federal obligations.
+- Obligations by awarding agency.
+- Obligations by award family.
+- Obligations by fiscal year.
+- Obligations by Oregon county, including unspecified county.
+- Top 10 recipients by net federal obligations.
+- Transaction-level details.
+
+## Important Limitations
+
+Federal obligations represent funding commitments, not necessarily actual expenditures or cash disbursements. Recipient totals do not necessarily represent total lifetime award values.
+
+Some transactions identify Oregon as the place of performance without specifying a county. These records are retained as geographically unspecified rather than assigned to counties using recipient locations.
+
+The analysis covers the selected FY2020–FY2025 prime transaction data and should not be interpreted as a complete accounting of all federal environmental spending in Oregon.
